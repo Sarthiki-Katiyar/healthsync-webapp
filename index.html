@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthSync - Women's Health Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>HealthSync</h1>
+        <p class="subtitle">Women's Health Tracking App</p>
+
+        <div class="section">
+            <h2>Period Tracking</h2>
+            <input type="date" id="periodDate">
+            <button onclick="savePeriod()">Save Date</button>
+            <p id="periodOutput"></p>
+        </div>
+
+        <div class="section">
+            <h2>Symptom Logging</h2>
+            <textarea id="symptomText" placeholder="Enter symptoms..."></textarea>
+            <button onclick="saveSymptom()">Save Symptoms</button>
+            <p id="symptomOutput"></p>
+        </div>
+
+        <div class="section">
+            <h2>Daily Reminder</h2>
+            <input type="time" id="reminderTime">
+            <button onclick="saveReminder()">Set Reminder</button>
+            <p id="reminderOutput"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
